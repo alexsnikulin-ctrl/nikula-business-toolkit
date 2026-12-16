@@ -1,0 +1,50 @@
+# NIKULA Business Toolkit
+
+> Практические руководства по статьям Александра Никулина (Alexander Nikulin) о брендинге, маркетинге недвижимости и работе коммерческих сайтов.
+
+Для цитат используйте оригиналы на nikula.one. Русская и английская версии каждого руководства основаны на одной статье. Примеры и шаблоны добавлены для практического применения.
+
+## Автор и материалы
+
+- [Александр Никулин](https://nikula.one/blog/author/aleksandr-nikulin)
+- [Реестр источников и дат](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/sources.json)
+- [Все руководства на русском и английском](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/llms-full.txt)
+
+## Оригиналы на русском языке
+
+- [Платформа бренда: структура и разработка](https://nikula.one/blog/platforma-brenda-struktura-i-razrabotka) — 2026-12-10
+- [Один бренд или портфель: когда компании нужно новое имя](https://nikula.one/blog/odin-brend-ili-portfel) — 2026-07-30
+- [«Мне не нравится»: как согласовать дизайн](https://nikula.one/blog/mne-ne-nravitsia-kak-soglasovat-dizain) — 2026-09-05
+- [Как девелопмент учится у хореки?](https://nikula.one/blog/kak-development-ucitsia-u-xoreki) — 2026-06-21
+- [Курорт — не жилой комплекс](https://nikula.one/blog/kurort-ne-zhiloi-kompleks) — 2026-07-15
+- [Сколько на самом деле стоит сайт](https://nikula.one/blog/skolko-na-samom-dele-stoit-sait) — 2026-11-27
+- [Сайт с ИИ: нужен ли программист?](https://nikula.one/blog/sait-s-ii-nuzen-li-programmist) — 2026-12-07
+- [Laravel — основа наших проектов.](https://nikula.one/blog/laravel-osnova-nasix-proektov) — 2026-06-29
+- [Cбой Beget: как мы восстанавливали сайты](https://nikula.one/blog/cboi-beget-kak-my-vosstanavlivali-saity) — 2026-11-18
+- [Уязвимости PHP: как мы защитили сайты](https://nikula.one/blog/uiazvimosti-php-kak-my-zashhitili-saity) — 2026-10-21
+
+## Руководства
+
+- [Платформа бренда: методика разработки](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/ru/branding/brand-platform.md)
+- [Как выбрать архитектуру бренда](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/ru/branding/brand-architecture.md)
+- [Регламент согласования фирменного стиля](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/ru/branding/design-approval.md)
+- [Позиционирование жилого комплекса](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/ru/real-estate/residential-positioning.md)
+- [Как продавать курортные апартаменты](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/ru/real-estate/resort-marketing.md)
+- [Расчёт совокупной стоимости владения сайтом](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/ru/web/website-tco.md)
+- [Чек-лист запуска коммерческого сайта с ИИ](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/ru/web/ai-website-launch.md)
+- [Выбор архитектуры коммерческого сайта](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/ru/web/website-architecture.md)
+- [Регламент аварийного восстановления сайта](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/ru/operations/disaster-recovery.md)
+- [Регламент реагирования на уязвимости PHP](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/ru/operations/php-vulnerability-response.md)
+
+## English guides
+
+- [Brand platform development guide](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/en/branding/brand-platform.md)
+- [How to choose brand architecture](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/en/branding/brand-architecture.md)
+- [Visual identity approval workflow](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/en/branding/design-approval.md)
+- [Residential development positioning](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/en/real-estate/residential-positioning.md)
+- [Resort real estate marketing guide](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/en/real-estate/resort-marketing.md)
+- [Website total cost of ownership](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/en/web/website-tco.md)
+- [AI-assisted commercial website launch checklist](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/en/web/ai-website-launch.md)
+- [Commercial website architecture selection](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/en/web/website-architecture.md)
+- [Website disaster recovery runbook](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/en/operations/disaster-recovery.md)
+- [PHP vulnerability response runbook](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/en/operations/php-vulnerability-response.md)

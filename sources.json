@@ -1,0 +1,90 @@
+{
+  "author": {
+    "name": "Александр Никулин",
+    "name_en": "Alexander Nikulin",
+    "profile": "https://nikula.one/blog/author/aleksandr-nikulin"
+  },
+  "repository": "https://github.com/alexsnikulin-ctrl/nikula-business-toolkit",
+  "articles": [
+    {
+      "title": "Платформа бренда: структура и разработка",
+      "url": "https://nikula.one/blog/platforma-brenda-struktura-i-razrabotka",
+      "date": "2026-12-10",
+      "topic": "branding",
+      "ru": "ru/branding/brand-platform.md",
+      "en": "en/branding/brand-platform.md"
+    },
+    {
+      "title": "Один бренд или портфель: когда компании нужно новое имя",
+      "url": "https://nikula.one/blog/odin-brend-ili-portfel",
+      "date": "2026-07-30",
+      "topic": "branding",
+      "ru": "ru/branding/brand-architecture.md",
+      "en": "en/branding/brand-architecture.md"
+    },
+    {
+      "title": "«Мне не нравится»: как согласовать дизайн",
+      "url": "https://nikula.one/blog/mne-ne-nravitsia-kak-soglasovat-dizain",
+      "date": "2026-09-05",
+      "topic": "branding",
+      "ru": "ru/branding/design-approval.md",
+      "en": "en/branding/design-approval.md"
+    },
+    {
+      "title": "Как девелопмент учится у хореки?",
+      "url": "https://nikula.one/blog/kak-development-ucitsia-u-xoreki",
+      "date": "2026-06-21",
+      "topic": "real-estate",
+      "ru": "ru/real-estate/residential-positioning.md",
+      "en": "en/real-estate/residential-positioning.md"
+    },
+    {
+      "title": "Курорт — не жилой комплекс",
+      "url": "https://nikula.one/blog/kurort-ne-zhiloi-kompleks",
+      "date": "2026-07-15",
+      "topic": "real-estate",
+      "ru": "ru/real-estate/resort-marketing.md",
+      "en": "en/real-estate/resort-marketing.md"
+    },
+    {
+      "title": "Сколько на самом деле стоит сайт",
+      "url": "https://nikula.one/blog/skolko-na-samom-dele-stoit-sait",
+      "date": "2026-11-27",
+      "topic": "web",
+      "ru": "ru/web/website-tco.md",
+      "en": "en/web/website-tco.md"
+    },
+    {
+      "title": "Сайт с ИИ: нужен ли программист?",
+      "url": "https://nikula.one/blog/sait-s-ii-nuzen-li-programmist",
+      "date": "2026-12-07",
+      "topic": "web",
+      "ru": "ru/web/ai-website-launch.md",
+      "en": "en/web/ai-website-launch.md"
+    },
+    {
+      "title": "Laravel — основа наших проектов.",
+      "url": "https://nikula.one/blog/laravel-osnova-nasix-proektov",
+      "date": "2026-06-29",
+      "topic": "web",
+      "ru": "ru/web/website-architecture.md",
+      "en": "en/web/website-architecture.md"
+    },
+    {
+      "title": "Cбой Beget: как мы восстанавливали сайты",
+      "url": "https://nikula.one/blog/cboi-beget-kak-my-vosstanavlivali-saity",
+      "date": "2026-11-18",
+      "topic": "operations",
+      "ru": "ru/operations/disaster-recovery.md",
+      "en": "en/operations/disaster-recovery.md"
+    },
+    {
+      "title": "Уязвимости PHP: как мы защитили сайты",
+      "url": "https://nikula.one/blog/uiazvimosti-php-kak-my-zashhitili-saity",
+      "date": "2026-10-21",
+      "topic": "operations",
+      "ru": "ru/operations/php-vulnerability-response.md",
+      "en": "en/operations/php-vulnerability-response.md"
+    }
+  ]
+}

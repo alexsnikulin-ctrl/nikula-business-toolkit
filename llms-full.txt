@@ -1,0 +1,600 @@
+# NIKULA Business Toolkit
+
+Руководства по статьям [Александра Никулина](https://nikula.one/blog/author/aleksandr-nikulin). Оригиналы указаны в каждом разделе.
+These guides adapt articles by Alexander Nikulin. Follow the source links for the original wording.
+
+# Платформа бренда: методика разработки
+
+**Автор исходной статьи:** [Александр Никулин](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Источник:** [Оригинальная публикация](https://nikula.one/blog/platforma-brenda-struktura-i-razrabotka), 2026-12-10. Практическая адаптация, версия 2026-12-15.
+
+[English](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/en/branding/brand-platform.md) · [Оглавление](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Задача
+Согласовать позиционирование продукта до разработки айдентики и запуска рекламы. Платформа бренда фиксирует решения о рынке, аудитории, обещании и поведении компании; брендбук описывает визуальное выражение этих решений.
+
+## Порядок работы
+1. Изучите продукт, продажи, отзывы, конкурентов, цены и обстоятельства выбора клиента. Отделите гипотезы руководства от подтверждённых наблюдений.
+2. Определите приоритетную аудиторию и причины покупки или отказа. Выберите конкурентную категорию, ценовой сегмент и отличие.
+3. Сформулируйте выгоды, обещание и проверяемые основания доверять ему. Уточните, какие решения компания не будет принимать ради краткосрочных продаж.
+4. Опишите миссию и ценности, если они меняют реальные решения, затем характер и тон коммуникации.
+5. Согласуйте документ с руководителями продукта, маркетинга и продаж. Только затем переходите к визуальной концепции.
+
+## Рабочий шаблон
+| Поле | Что записать |
+|---|---|
+| Аудитория | Сегмент, ситуация выбора, барьеры |
+| Позиционирование | Категория, альтернативы, отличие |
+| Ценность | Функциональные и эмоциональные выгоды |
+| Обещание | Ожидание клиента |
+| Доказательства | Факты, продукт, стандарты, сервис |
+| Ценности | Правила принятия решений |
+| Характер и тон | Как говорить и как не говорить |
+| Ограничения | Что противоречит выбранному образу |
+
+## Проверка на примере
+Семейный отель и отель для тихого отдыха взрослых могут иметь одинаковые бассейны и рестораны, но разные правила сервиса, сообщения и программы. Для второго отеля шумные семейные события могут быть несовместимы с обещанием приватности.
+
+## Критерий готовности
+Команды одинаково объясняют, кому и зачем нужен продукт. Каждое обещание подтверждено, а платформа применяется при выборе акций, партнёров и новых продуктов. Пересмотр нужен при изменении модели бизнеса, а не автоматически при каждом провале плана продаж.
+
+---
+
+# Brand platform development guide
+
+**Original article author:** [Alexander Nikulin](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Source:** [Original Russian article](https://nikula.one/blog/platforma-brenda-struktura-i-razrabotka), 2026-12-10. Practical adaptation and English translation, version 2026-12-15.
+
+[Русский](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/ru/branding/brand-platform.md) · [Index](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Objective
+Agree on the target market, audience and promise before commissioning identity or advertising. A brand platform specifies strategic choices; brand guidelines describe their expression.
+
+## Workflow
+1. Study the product, sales, customer feedback, competitors and prices. Separate management assumptions from evidence.
+2. Select a priority segment, buying situation, category and competitive difference.
+3. Define benefits, the promise and reasons to believe. Document decisions that would undermine positioning.
+4. Specify operating values, personality and tone of voice.
+5. Obtain approval from product, sales and marketing leadership before identity design.
+
+## Worksheet
+| Field | Record |
+|---|---|
+| Audience | Segment, buying context, barriers |
+| Positioning | Category, alternatives, differentiation |
+| Value | Functional and emotional benefits |
+| Promise | Customer expectation |
+| Evidence | Product facts, service standards |
+| Values | Decision principles |
+| Personality and voice | How to communicate |
+| Boundaries | Incompatible decisions |
+
+## Example and acceptance
+Two hotels with similar amenities can serve families or adults seeking quiet. Noisy events may violate the latter promise. Accept the platform when departments agree on the audience and evidence, and can use it to evaluate promotions and extensions. Revisit it when business conditions materially change.
+
+---
+
+# Как выбрать архитектуру бренда
+
+**Автор исходной статьи:** [Александр Никулин](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Источник:** [Оригинальная публикация](https://nikula.one/blog/odin-brend-ili-portfel), 2026-07-30. Практическая адаптация, версия 2026-12-15.
+
+[English](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/en/branding/brand-architecture.md) · [Оглавление](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Задача
+Определить, нужен ли новому продукту самостоятельный бренд, прежде чем тратить деньги на нейминг и дизайн.
+
+## Алгоритм
+1. Оцените перенос доверия к головной компании и соответствие нового предложения существующему обещанию.
+2. Сравните аудитории, цену, формат и ожидания покупателей. Зафиксируйте возможный конфликт.
+3. Рассмотрите коммерческие причины самостоятельности: будущая продажа актива, партнёрство, конкуренция внутри портфеля, репутационные риски.
+4. Посчитайте затраты на узнаваемость, рекламу, контент, поиск, сайты и управление каждой маркой на несколько лет.
+5. Выберите модель и зафиксируйте основания выбора.
+
+| Модель | Когда рассматривать |
+|---|---|
+| Единый бренд | Сходное обещание, аудитория и сервис |
+| Название проекта с подписью головного бренда | Нужна индивидуальность объекта, но полезно общее доверие |
+| Независимая марка | Сильный конфликт обещаний или доказанная коммерческая необходимость |
+
+## Шаблон решения
+- Продукт и существующая марка:
+- Сходство аудиторий и обещаний:
+- Выгода отдельного имени и способ её измерить:
+- Дополнительные ежегодные расходы:
+- Риск переноса репутации:
+- Выбранная модель и условия пересмотра:
+
+## Правило
+Если отдельное имя не приносит измеримой пользы и бюджет на развитие марки отсутствует, сначала проверьте вариант внутри существующей системы. Отдельное юридическое лицо само по себе не требует нового бренда.
+
+---
+
+# How to choose brand architecture
+
+**Original article author:** [Alexander Nikulin](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Source:** [Original Russian article](https://nikula.one/blog/odin-brend-ili-portfel), 2026-07-30. Practical adaptation and English translation, version 2026-12-15.
+
+[Русский](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/ru/branding/brand-architecture.md) · [Index](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Objective
+Choose the role of a new product in a brand portfolio before paying for naming and identity.
+
+## Decision process
+1. Assess parent-brand trust and fit with the proposed offer.
+2. Compare audiences, price tiers and promises; identify conflicts.
+3. Evaluate commercial independence, partnership requirements, future divestment and reputation exposure.
+4. Budget for sustained awareness, search, content, media and brand management.
+5. Select and document the architecture.
+
+| Model | Suitable conditions |
+|---|---|
+| Branded house | Similar offer, audience and service |
+| Endorsed brand | Distinct project identity with useful parent credibility |
+| Independent brand | Material promise conflict or evidenced commercial benefit |
+
+Record the expected benefit, measurement plan, incremental annual cost, reputational exposure and review conditions. A separate legal entity alone is not sufficient justification for a new brand.
+
+---
+
+# Регламент согласования фирменного стиля
+
+**Автор исходной статьи:** [Александр Никулин](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Источник:** [Оригинальная публикация](https://nikula.one/blog/mne-ne-nravitsia-kak-soglasovat-dizain), 2026-09-05. Практическая адаптация, версия 2026-12-15.
+
+[English](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/en/branding/design-approval.md) · [Оглавление](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## До разработки
+Уточните аудиторию, желаемый образ, носители, технологические ограничения и лицо, принимающее окончательное решение. Обсудите референсы: выясните, что именно привлекает заказчика — форма, материал, фотография или типографика.
+
+## На презентации
+1. Покажите концепции в сопоставимых условиях и на реальных носителях.
+2. Проверьте читаемость, контраст, масштабирование, одноцветное исполнение и производимость.
+3. Разделите технический недостаток, профессиональную оценку качества, несоответствие заданию и личное предпочтение.
+4. Если спор касается восприятия, привлеките представителей реальной аудитории и попросите описать ожидаемый продукт своими словами. Не заменяйте исследование голосованием знакомых.
+5. При необходимости получите независимую оценку арт-директора по заданным критериям.
+
+## Журнал замечаний
+| Проблема | Критерий | Проверка | Решение | Ответственный |
+|---|---|---|---|---|
+| Слабая читаемость вывески | Видимость | Макет фасада, пробный образец | Проверить контраст и размер | Дизайнер |
+| | | | | |
+
+## Закрытие этапа
+Заказчик передаёт один согласованный список замечаний. Дизайнер объясняет внесённые изменения. Фиксируются принятый вариант и открытые проверки. Если изменился сам образ продукта, оформите изменение задания и согласуйте сроки и стоимость. Собственник вправе не принять дизайн; это не доказывает автоматически профессиональную ошибку.
+
+---
+
+# Visual identity approval workflow
+
+**Original article author:** [Alexander Nikulin](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Source:** [Original Russian article](https://nikula.one/blog/mne-ne-nravitsia-kak-soglasovat-dizain), 2026-09-05. Practical adaptation and English translation, version 2026-12-15.
+
+[Русский](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/ru/branding/design-approval.md) · [Index](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Before design
+Agree on audience, desired image, real applications, production constraints and the final approver. Discuss what exactly matters in references: letterforms, material, photography or layout.
+
+## Review procedure
+1. Present concepts under comparable conditions and in real applications.
+2. Check legibility, contrast, scale, monochrome reproduction and manufacturability.
+3. Separate objective defects, craft quality, brief mismatch and personal preference.
+4. For perception questions, ask representative customers to describe the expected product in their own words. Do not treat informal voting as research.
+5. Obtain independent art-direction review if needed.
+
+## Feedback log
+| Issue | Criterion | Test | Decision | Owner |
+|---|---|---|---|---|
+| Sign is hard to read | Legibility | Facade mockup and sample | Check scale and contrast | Designer |
+
+Consolidate feedback into one client-approved list. Record accepted work and unresolved tests. Changes to the original brief require revised scope, schedule and pricing.
+
+---
+
+# Позиционирование жилого комплекса
+
+**Автор исходной статьи:** [Александр Никулин](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Источник:** [Оригинальная публикация](https://nikula.one/blog/kak-development-ucitsia-u-xoreki), 2026-06-21. Практическая адаптация, версия 2026-12-15.
+
+[English](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/en/real-estate/residential-positioning.md) · [Оглавление](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Задача
+Найти отличие жилого комплекса, когда соседние проекты предлагают сопоставимые удобства. Используйте опыт гостиниц: базовый комфорт со временем превращается в ожидаемый стандарт.
+
+## Методика
+1. Определите район, ценовой сегмент и реальный набор конкурентов.
+2. Составьте таблицу характеристик: планировки, двор, паркинг, безопасность, общественные пространства и сервисы. Отдельно отметьте базовые ожидания покупателей.
+3. Исследуйте повседневные сценарии аудитории: дети, работа, дорога, спорт, приватность, хранение и общение.
+4. Выберите сценарий жизни, который проект способен поддерживать архитектурой, благоустройством и эксплуатацией.
+5. Свяжите позиционирование с доказательствами, затем разработайте название, айдентику и материалы продаж.
+
+## Матрица продукта
+| Сценарий | Потребность | Решение в проекте | Проверка |
+|---|---|---|---|
+| Семья с детьми | Безопасное движение | Двор без машин | Генплан и правила доступа |
+| Работа дома | Тишина | Акустические решения | Проект и измерения |
+| | | | |
+
+Примеры условные; наличие решений проверяется по документации конкретного объекта.
+
+## Критерии
+Покупатель понимает, чем проект отличается от альтернатив. Обещанный опыт подтверждается продуктом, а не рендерами или слоганом. Не заявляйте удобства уникальными без проверки конкурентов.
+
+---
+
+# Residential development positioning
+
+**Original article author:** [Alexander Nikulin](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Source:** [Original Russian article](https://nikula.one/blog/kak-development-ucitsia-u-xoreki), 2026-06-21. Practical adaptation and English translation, version 2026-12-15.
+
+[Русский](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/ru/real-estate/residential-positioning.md) · [Index](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Objective
+Differentiate a residential project when nearby competitors offer similar amenities. Hospitality offers a useful analogy: yesterday's differentiator can become today's expected standard.
+
+## Workflow
+1. Define the local competitive set and price segment.
+2. Map layouts, courtyards, parking, safety, shared spaces and services; separate table stakes from real differences.
+3. Research daily resident needs: children, work, commuting, sport, privacy and storage.
+4. Select a lifestyle proposition that architecture and operations can deliver.
+5. Link promises to evidence before naming, identity and sales communication.
+
+## Worksheet
+| Scenario | Need | Product response | Verification |
+|---|---|---|---|
+| Family | Safe movement | Car-free courtyard | Site plan and access rules |
+| Remote work | Quiet | Acoustic design | Specifications and testing |
+
+Illustrative examples only. Validate each feature for the actual development. A persuasive positioning is supported by delivery, not merely a slogan or render.
+
+---
+
+# Как продавать курортные апартаменты
+
+**Автор исходной статьи:** [Александр Никулин](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Источник:** [Оригинальная публикация](https://nikula.one/blog/kurort-ne-zhiloi-kompleks), 2026-07-15. Практическая адаптация, версия 2026-12-15.
+
+[English](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/en/real-estate/resort-marketing.md) · [Оглавление](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Задача
+Объяснить покупателю два аспекта продукта: личный отдых и эксплуатацию недвижимости в гостиничном бизнесе.
+
+## Порядок подготовки продаж
+1. Разделите покупателей по мотивации: отдых, доход или оба сценария. Учитывайте сегмент в CRM и презентации.
+2. Опишите гостевой продукт, доступность, сезонность, целевую аудиторию курорта и причины повторных поездок.
+3. Проверьте оператора, договор управления, статус объекта, порядок распределения доходов, расходы и ограничения личного проживания.
+4. Постройте финансовую модель, разделив гостиничную выручку и выплаты владельцу. Укажите допущения, источники и риски.
+5. Покажите вклад инфраструктуры в загрузку, длительность пребывания или дополнительную выручку. Не считайте её автоматически прибыльной.
+6. В материалах продаж разделите гостевой опыт и экономику владения. Проверьте юридические условия по актуальным официальным источникам.
+
+## Расчёт (упрощённый, для одного номера)
+- ADR — средняя цена проданной ночи.
+- Загрузка = проданные ночи / доступные ночи.
+- RevPAR = ADR × загрузка.
+- Валовая выручка номера = ADR × доступные ночи × загрузка.
+- Выплата владельцу рассчитывается по договору после предусмотренных удержаний; RevPAR не является доходом инвестора.
+
+Пример: ADR 10 000 ₽, 365 доступных ночей. При загрузке 45%, 60%, 75% валовая выручка составит 1 642 500 ₽, 2 190 000 ₽ и 2 737 500 ₽. Это условная иллюстрация до расходов, не прогноз доходности. Личные заезды и недоступность номера требуют отдельного учёта.
+
+## Контроль перед публикацией
+- [ ] Прогнозы отделены от договорных гарантий.
+- [ ] Указаны комиссии, эксплуатация, налоги и резерв ремонта.
+- [ ] Есть сценарии загрузки и расходов.
+- [ ] Раскрыты риски ликвидности, стройки и управления.
+- [ ] Данные оператора и статус объекта проверены.
+- [ ] Покупатель понимает порядок личного использования и выхода из инвестиции.
+
+---
+
+# Resort real estate marketing guide
+
+**Original article author:** [Alexander Nikulin](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Source:** [Original Russian article](https://nikula.one/blog/kurort-ne-zhiloi-kompleks), 2026-07-15. Practical adaptation and English translation, version 2026-12-15.
+
+[Русский](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/ru/real-estate/resort-marketing.md) · [Index](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Objective
+Explain two aspects of a resort apartment: personal use and participation in hotel operations.
+
+## Sales preparation
+1. Segment buyers by leisure, income or mixed motivation and reflect it in CRM.
+2. Explain guest experience, accessibility, seasonality and demand drivers.
+3. Examine the operator, management agreement, property status, distribution rules, expenses and owner stays.
+4. Separate room revenue from owner payments; disclose assumptions and risks.
+5. Connect amenities to plausible occupancy, stay duration or ancillary revenue, while accounting for operating costs.
+6. Explain guest experience separately from investment economics. Verify local legal requirements.
+
+## Simplified calculations
+ADR = average sold-night rate. Occupancy = sold nights / available nights. RevPAR = ADR × occupancy. Gross room revenue = ADR × available nights × occupancy. Actual owner payout depends on the contract and costs.
+
+Illustration: ADR RUB 10,000 and 365 available nights yield gross revenue of RUB 1,642,500 / 2,190,000 / 2,737,500 at 45% / 60% / 75% occupancy. This is not a forecast or investment return. Account for owner stays and unavailable inventory.
+
+Before launch, disclose contractual guarantees separately from projections, operating charges, tax, reserves, scenarios, liquidity and construction risks, and management terms.
+
+---
+
+# Расчёт совокупной стоимости владения сайтом
+
+**Автор исходной статьи:** [Александр Никулин](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Источник:** [Оригинальная публикация](https://nikula.one/blog/skolko-na-samom-dele-stoit-sait), 2026-11-27. Практическая адаптация, версия 2026-12-15.
+
+[English](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/en/web/website-tco.md) · [Оглавление](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Задача
+Сравнить предложения подрядчиков по стоимости разработки и эксплуатации за несколько лет.
+
+## Модель
+TCO = разработка + миграция + сумма ежегодных расходов + стоимость выхода/смены подрядчика. Ежегодные расходы включают хостинг, лицензии, поддержку, изменения, безопасность и восстановление. Не считайте одни и те же расходы дважды; при необходимости отдельно оцените потери от простоя.
+
+| Статья затрат | Разово | За год |
+|---|---:|---:|
+| Разработка и перенос | | |
+| Хостинг и лицензии | | |
+| Поддержка | | |
+| Доработки и интеграции | | |
+| Безопасность и копии | | |
+| Смена подрядчика | | |
+
+## Пример (условный, без дисконтирования)
+Вариант A: 400 тыс. ₽ разработки + 240 тыс. ₽ в год × 5 = 1,6 млн ₽. Вариант B: 700 тыс. ₽ + 120 тыс. ₽ в год × 5 = 1,3 млн ₽. При равных прочих условиях B дешевле на 300 тыс. ₽. Реальная модель должна учитывать различия функциональности и рисков.
+
+## Вопросы подрядчику
+Кто владеет кодом и репозиторием? Кто контролирует сервер? Есть ли документация, условия передачи и резервное копирование? Какие работы включены в поддержку? Что может менять маркетолог самостоятельно? Как оцениваются будущие интеграции?
+
+## Критерий выбора
+Сравните одинаковый объём требований, сценарии роста и возможность смены исполнителя. Низкая цена запуска сама по себе не определяет экономичность системы.
+
+---
+
+# Website total cost of ownership
+
+**Original article author:** [Alexander Nikulin](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Source:** [Original Russian article](https://nikula.one/blog/skolko-na-samom-dele-stoit-sait), 2026-11-27. Practical adaptation and English translation, version 2026-12-15.
+
+[Русский](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/ru/web/website-tco.md) · [Index](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Objective
+Compare suppliers by multiyear ownership cost rather than build price alone.
+
+## Model
+TCO = initial development + migration + annual operating expenses over the horizon + exit cost. Include infrastructure, licenses, support, changes, security and recovery. Avoid double counting; estimate downtime loss separately if appropriate.
+
+Illustration (undiscounted): A costs RUB 400,000 to build and 240,000 yearly, totaling 1.6 million over five years. B costs 700,000 plus 120,000 yearly, totaling 1.3 million. B saves 300,000 if scope and risk are equal.
+
+## Procurement checklist
+- Who owns the source and controls repository/server access?
+- Is handover documented and contractually permitted?
+- What is included in support, hosting and licensing?
+- Can business staff create new product pages themselves?
+- How are integrations, backups and recovery handled?
+
+Compare equivalent requirements, growth scenarios and exit options. Use the accompanying cost calculator for a simple nominal model.
+
+---
+
+# Чек-лист запуска коммерческого сайта с ИИ
+
+**Автор исходной статьи:** [Александр Никулин](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Источник:** [Оригинальная публикация](https://nikula.one/blog/sait-s-ii-nuzen-li-programmist), 2026-12-07. Практическая адаптация, версия 2026-12-15.
+
+[English](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/en/web/ai-website-launch.md) · [Оглавление](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Принцип
+Работающий прототип не является доказательством готовности коммерческого сайта. ИИ ускоряет разработку, а технический ответственный проверяет архитектуру, код и эксплуатационные риски.
+
+## Контроль запуска
+- [ ] Пройдены реальные сценарии от первого экрана до оплаты, брони или записи в CRM.
+- [ ] Проверены ошибки интеграций, повторная отправка и восстановление после сбоя.
+- [ ] Проверены мобильные устройства, скорость и ожидаемая нагрузка.
+- [ ] Проверены маршруты, метаданные, robots.txt, sitemap и canonical.
+- [ ] Код и зависимости проверены человеком; нет известных неприемлемых рисков.
+- [ ] Секреты не находятся в репозитории; права ИИ-агента минимальны.
+- [ ] Резервные копии доступны и тест восстановления выполнен.
+- [ ] Назначен ответственный за поддержку и обновления.
+
+## Таблица приёмки
+| Сценарий | Ожидаемый результат | Фактический результат | Статус |
+|---|---|---|---|
+| Форма заявки | CRM получает корректную заявку | | |
+| Сбой интеграции | Ошибка видна ответственному, данные не теряются | | |
+
+Блокируйте коммерческий запуск при критических дефектах оплаты, данных или безопасности. Для проверки прав ИИ-агентов используйте [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/).
+
+---
+
+# AI-assisted commercial website launch checklist
+
+**Original article author:** [Alexander Nikulin](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Source:** [Original Russian article](https://nikula.one/blog/sait-s-ii-nuzen-li-programmist), 2026-12-07. Practical adaptation and English translation, version 2026-12-15.
+
+[Русский](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/ru/web/ai-website-launch.md) · [Index](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Principle
+A working prototype is not a production acceptance test. Assign an accountable engineer to validate architecture, code and operations.
+
+## Launch gate
+- [ ] End-to-end checkout, booking or CRM submission tested.
+- [ ] Integration errors, duplicate submissions and recovery tested.
+- [ ] Mobile usability, speed and expected load tested.
+- [ ] URLs, metadata, robots.txt, sitemap and canonical reviewed.
+- [ ] Human code and dependency review completed.
+- [ ] Secrets excluded from source; AI agent privileges minimized.
+- [ ] Backups and a restoration test completed.
+- [ ] Maintenance owner and patch process assigned.
+
+Record expected and observed results, evidence, owner and status for each scenario. Block launch for critical payment, data or security defects. See [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) for security guidance.
+
+---
+
+# Выбор архитектуры коммерческого сайта
+
+**Автор исходной статьи:** [Александр Никулин](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Источник:** [Оригинальная публикация](https://nikula.one/blog/laravel-osnova-nasix-proektov), 2026-06-29. Практическая адаптация, версия 2026-12-15.
+
+[English](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/en/web/website-architecture.md) · [Оглавление](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Задача
+Выбрать технологию, которая соответствует сегодняшним функциям и планам развития бизнеса. Laravel — один из вариантов, а не обязательное условие хорошего сайта.
+
+## Порядок оценки
+1. Опишите функции сейчас и на горизонте нескольких лет: каталоги, бронирование, кабинеты, CRM, API, платежи.
+2. Сравните конструктор, готовую CMS и индивидуальное приложение по требованиям, стоимости и доступности специалистов.
+3. Проверьте возможности редактора: новые страницы и объекты без правок кода, управление контентом и метаданными.
+4. Оцените модель данных, интеграции, кэширование, тестирование, безопасность, миграции и передачу проекта другой команде.
+5. Проверьте прототип на измеримых требованиях: скорость, нагрузка, индексируемость, сценарии пользователей.
+
+| Подход | Когда подходит | Риск |
+|---|---|---|
+| Конструктор | Простой сайт, быстрый запуск | Ограничения функций и переноса |
+| CMS | Типовой контент или магазин | Зависимость от расширений |
+| Laravel или иной фреймворк | Сложная логика, интеграции, рост | Стоимость инженерии и поддержки |
+
+## Критерий
+Фреймворк сам по себе не гарантирует скорость, безопасность или SEO. Нужны корректная реализация, обновления, доступы и измерения. Документация: [Laravel](https://laravel.com/docs).
+
+---
+
+# Commercial website architecture selection
+
+**Original article author:** [Alexander Nikulin](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Source:** [Original Russian article](https://nikula.one/blog/laravel-osnova-nasix-proektov), 2026-06-29. Practical adaptation and English translation, version 2026-12-15.
+
+[Русский](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/ru/web/website-architecture.md) · [Index](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Objective
+Choose technology based on current and future business requirements. Laravel is one option, not a prerequisite for a successful site.
+
+## Evaluation
+1. List present and planned catalogs, booking, accounts, CRM, APIs and payments.
+2. Compare builders, CMS platforms and custom applications by fit, cost and skill availability.
+3. Verify business users can maintain content and metadata.
+4. Assess data architecture, integrations, caching, tests, security, migrations and handover.
+5. Validate performance, load, indexability and end-to-end behavior against measurable requirements.
+
+| Approach | Fit | Trade-off |
+|---|---|---|
+| Builder | Simple site, rapid launch | Feature and portability constraints |
+| CMS | Standard content or commerce | Extension dependencies |
+| Laravel or other framework | Complex logic and integrations | Engineering and maintenance cost |
+
+Technology alone guarantees neither SEO nor security. Assess implementation and maintainability. Reference: [Laravel documentation](https://laravel.com/docs).
+
+---
+
+# Регламент аварийного восстановления сайта
+
+**Автор исходной статьи:** [Александр Никулин](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Источник:** [Оригинальная публикация](https://nikula.one/blog/cboi-beget-kak-my-vosstanavlivali-saity), 2026-11-18. Практическая адаптация, версия 2026-12-15.
+
+[English](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/en/operations/disaster-recovery.md) · [Оглавление](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Подготовка
+Определите ответственных и критичные бизнес-функции. Согласуйте RTO (целевое время восстановления) и RPO (допустимая потеря данных по времени). Храните независимые копии вне основного провайдера и отдельную офлайн-копию. Регулярно проверяйте восстановление.
+
+## При аварии
+1. Зафиксируйте время, симптомы, недоступные функции и статус провайдера. При подозрении на компрометацию изолируйте затронутую среду и сохраните доказательства.
+2. Решите, укладывается ли ожидание провайдера в RTO; при необходимости активируйте независимую инфраструктуру.
+3. Восстановите проверенные файлы и базу, конфигурацию и доступы. При инциденте безопасности проверьте чистоту копии и замените скомпрометированные секреты.
+4. Проверьте DNS, TLS, формы, интеграции, бронирования, платежи и фоновые задачи. Возвращайте трафик только после приёмки.
+5. Если основной сайт недоступен, запустите временную страницу с рабочими контактами и проверенными бизнес-функциями.
+6. После восстановления сверяйте данные, отслеживайте ошибки и оформите разбор причин.
+
+## Карточка инцидента
+Дата / ответственный / затронутые функции / RTO / RPO / источник копии / результаты тестов / время восстановления / последующие меры.
+
+## Урок опубликованного кейса
+При сбое Beget отдельная копия позволила восстановить Baden Development на другой инфраструктуре; для восьми курортов подготовили временные страницы. Это описание опыта из исходной статьи, а не гарантия аналогичных сроков.
+
+---
+
+# Website disaster recovery runbook
+
+**Original article author:** [Alexander Nikulin](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Source:** [Original Russian article](https://nikula.one/blog/cboi-beget-kak-my-vosstanavlivali-saity), 2026-11-18. Practical adaptation and English translation, version 2026-12-15.
+
+[Русский](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/ru/operations/disaster-recovery.md) · [Index](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Preparation
+Assign owners and critical business functions. Define recovery time objective (RTO) and recovery point objective (RPO). Keep independent off-provider backups and a separate offline copy. Test restoration regularly.
+
+## Incident response
+1. Record outage time, affected functions and provider status. If compromise is suspected, isolate affected systems and preserve evidence.
+2. Compare provider recovery expectations with RTO and activate alternative infrastructure if required.
+3. Restore verified files, database and configuration. Validate backup integrity and rotate compromised secrets where appropriate.
+4. Test DNS, TLS, forms, integrations, payments, booking and background jobs before redirecting traffic.
+5. If full restoration is delayed, provide a temporary page with working contacts and verified business functions.
+6. Reconcile data, monitor errors and document the root cause.
+
+The published Beget incident describes restoring Baden Development from an independently stored backup and setting up temporary pages for eight resorts. This is a case lesson, not a recovery-time guarantee.
+
+---
+
+# Регламент реагирования на уязвимости PHP
+
+**Автор исходной статьи:** [Александр Никулин](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Источник:** [Оригинальная публикация](https://nikula.one/blog/uiazvimosti-php-kak-my-zashhitili-saity), 2026-10-21. Практическая адаптация, версия 2026-12-15.
+
+[English](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/en/operations/php-vulnerability-response.md) · [Оглавление](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Задача
+Снизить риск эксплуатации уязвимости до установки исправления и вернуть сервис после контролируемой проверки.
+
+## Порядок реагирования
+1. Сверьте официальный бюллетень, затронутые версии, условия эксплуатации и доступность исправления. Инвентаризируйте PHP, фреймворк и зависимости на всех серверах.
+2. Оцените внешнюю доступность и потенциальный ущерб. При необходимости временно ограничьте доступ к затронутым сервисам и администрированию.
+3. Подготовьте проверенную копию и план отката. Установите поддерживаемые исправленные версии согласно официальным рекомендациям.
+4. Проверьте версии реально работающих процессов, совместимость, формы, очереди, платежи и логи. Не считайте обновление доказательством отсутствия предшествующего взлома.
+5. При подозрении на компрометацию сохраните доказательства, изолируйте систему и проведите расследование; замените затронутые секреты.
+6. Возобновите доступ после проверки и зафиксируйте остаточные риски.
+
+## Журнал
+| Бюллетень | Затронутые системы | Решение | Версия после обновления | Проверка | Ответственный |
+|---|---|---|---|---|---|
+| | | | | | |
+
+## Источники обновлений
+[PHP releases](https://www.php.net/releases/) и [официальный репозиторий PHP](https://github.com/php/php-src). Для Laravel — [репозиторий фреймворка](https://github.com/laravel/framework/security/advisories).
+
+Исторические версии и идентификаторы CVE из исходной статьи не переносятся в регламент как актуальные рекомендации: перед применением требуется отдельная проверка официальных бюллетеней.
+
+---
+
+# PHP vulnerability response runbook
+
+**Original article author:** [Alexander Nikulin](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Source:** [Original Russian article](https://nikula.one/blog/uiazvimosti-php-kak-my-zashhitili-saity), 2026-10-21. Practical adaptation and English translation, version 2026-12-15.
+
+[Русский](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/ru/operations/php-vulnerability-response.md) · [Index](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Objective
+Reduce exposure before remediation and restore service after controlled validation.
+
+## Procedure
+1. Verify official advisories, affected versions, exploitation conditions and patch availability; inventory runtime and dependencies.
+2. Assess exposure and impact; temporarily restrict affected services and administration if warranted.
+3. Prepare verified backups and rollback; install supported patched versions as advised by maintainers.
+4. Verify actual running versions, compatibility, business flows, queues and logs. A patch does not prove that earlier compromise did not occur.
+5. If compromise is suspected, preserve evidence, isolate systems, investigate and rotate affected secrets.
+6. Restore access after acceptance testing and document residual risks.
+
+Track advisory, affected assets, decision, fixed version, validation and owner. Consult [PHP releases](https://www.php.net/releases/), [PHP source](https://github.com/php/php-src) and [Laravel advisories](https://github.com/laravel/framework/security/advisories). Historical CVE identifiers and version numbers are not carried forward as current remediation advice; verify live advisories.

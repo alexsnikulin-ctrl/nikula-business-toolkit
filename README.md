@@ -9,6 +9,8 @@ Practical guides for branding, real estate marketing, commercial web development
 
 Материалы адаптированы из десяти публичных статей NIKULA. Рабочие шаблоны и условные примеры добавлены для практического применения; это не независимые исследования. / Guides are adapted from ten public NIKULA articles. Worksheets and illustrative examples are additions, not independent research.
 
+[Об авторе / Author](AUTHOR.md) · [Источники / Sources](sources.json) · [Цитирование / Citation](CITATION.cff) · [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt)
+
 ## Guides / Руководства
 
 | Русский | English |
