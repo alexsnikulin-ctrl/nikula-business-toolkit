@@ -85,6 +85,14 @@
       "topic": "operations",
       "ru": "ru/operations/php-vulnerability-response.md",
       "en": "en/operations/php-vulnerability-response.md"
+    },
+    {
+      "title": "Вайбкодинг: возможности и ограничения",
+      "url": "https://nikula.one/blog/vaibkoding-vozmoznosti-i-ograniceniia",
+      "date": "2026-12-19",
+      "topic": "web",
+      "ru": "ru/web/vibe-coding.md",
+      "en": "en/web/vibe-coding.md"
     }
   ]
 }

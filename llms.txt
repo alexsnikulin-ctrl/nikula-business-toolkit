@@ -22,6 +22,7 @@
 - [Laravel — основа наших проектов.](https://nikula.one/blog/laravel-osnova-nasix-proektov) — 2026-06-29
 - [Cбой Beget: как мы восстанавливали сайты](https://nikula.one/blog/cboi-beget-kak-my-vosstanavlivali-saity) — 2026-11-18
 - [Уязвимости PHP: как мы защитили сайты](https://nikula.one/blog/uiazvimosti-php-kak-my-zashhitili-saity) — 2026-10-21
+- [Вайбкодинг: возможности и ограничения](https://nikula.one/blog/vaibkoding-vozmoznosti-i-ograniceniia) — 2026-12-19
 
 ## Руководства
 
@@ -35,6 +36,7 @@
 - [Выбор архитектуры коммерческого сайта](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/ru/web/website-architecture.md)
 - [Регламент аварийного восстановления сайта](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/ru/operations/disaster-recovery.md)
 - [Регламент реагирования на уязвимости PHP](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/ru/operations/php-vulnerability-response.md)
+- [Вайбкодинг: как проверить прототип перед запуском](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/ru/web/vibe-coding.md)
 
 ## English guides
 
@@ -48,3 +50,5 @@
 - [Commercial website architecture selection](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/en/web/website-architecture.md)
 - [Website disaster recovery runbook](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/en/operations/disaster-recovery.md)
 - [PHP vulnerability response runbook](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/en/operations/php-vulnerability-response.md)
+
+- [Vibe coding: how to evaluate a prototype before launch](https://raw.githubusercontent.com/alexsnikulin-ctrl/nikula-business-toolkit/main/en/web/vibe-coding.md)

@@ -598,3 +598,82 @@ Reduce exposure before remediation and restore service after controlled validati
 6. Restore access after acceptance testing and document residual risks.
 
 Track advisory, affected assets, decision, fixed version, validation and owner. Consult [PHP releases](https://www.php.net/releases/), [PHP source](https://github.com/php/php-src) and [Laravel advisories](https://github.com/laravel/framework/security/advisories). Historical CVE identifiers and version numbers are not carried forward as current remediation advice; verify live advisories.
+
+
+---
+
+# Вайбкодинг: как проверить прототип перед запуском
+
+**Автор исходной статьи:** [Александр Никулин](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Источник:** [Оригинальная публикация](https://nikula.one/blog/vaibkoding-vozmoznosti-i-ograniceniia), 2026-12-19. Практическая адаптация, версия 2026-12-20.
+
+[English](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/en/web/vibe-coding.md) · [Оглавление](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Задача
+
+Решить, стоит ли запускать внутренний сервис, который специалист собрал с помощью ИИ. В феврале 2025 года Андрей Карпати назвал вайбкодингом работу, при которой человек описывает задачу обычными словами и почти не читает код. В ноябре Collins выбрал этот термин словом года. В разработке с ИИ можно сохранить инженерный контроль над архитектурой, тестами, безопасностью и документацией.
+
+## Проверьте логику на одном отчёте
+
+Маркетолог знает, какие данные сопоставить и какое решение примет руководитель. Начните с этого решения. Например, руководителю нужно понять, когда стоит проверить падение числа заявок. Ниже условный тест для такого сервиса.
+
+1. Задайте источники, часовой пояс, правило учёта повторных заявок и порог уведомления. Сравнивайте завершённые периоды одинаковой длины.
+2. Соберите отчёт вручную на тестовых данных. До генерации кода запишите ожидаемое число заявок и решение об уведомлении.
+3. Попросите ИИ собрать прототип. Сверьте его расчёт с ручным. Повторите проверку с дубликатом и без ответа одного источника. Во втором случае отчёт должен показать, каких данных нет. Иначе сбой можно принять за падение спроса.
+4. Передайте разработчику примеры, ожидаемые результаты и найденные расхождения. Сохраните тесты для следующей версии.
+
+## Оцените затраты до запуска
+
+Запишите время на уточнение требований, проектирование, написание и проверку кода, тесты и интеграцию. Отдельно измерьте срок от постановки задачи до рабочего релиза. Для небольшого сервиса, на который раньше не выделяли бюджет, сравните стоимость разработки и поддержки с затратами на ручной отчёт.
+
+В статье приведены три разных наблюдения.
+
+- В [опросе Karat и The Harris Poll](https://karat.com/resource/ai-workforce-transformation-report/) в октябре 2026 года 82% опрошенных технологических руководителей США сообщили, что выпускают больше продуктов и функций. У 67% вырос срок вывода функций на рынок, у 44% стало больше ошибок в коде.
+- В [Writing Code vs. Shipping Code](https://doi.org/10.3386/w35275) исследователи изучили данные более 500 тыс. разработчиков GitHub. За три поколения ИИ-инструментов совокупный прирост числа коммитов составил 240%, релизов — 30%.
+- По [отчёту Microsoft от 17 декабря 2026 года](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf), в шести командах медианное ожидание первого комментария к коду выросло с 1,21 до 8,65 часа. Доля изменений, принятых за 30 дней, почти не изменилась. Авторы не установили, что задержку вызвал ИИ.
+
+На диаграмме в статье указана доля руководителей, у которых стало больше времени уходить на проверку результатов ИИ (72%), уточнение требований (60%), архитектуру (60%), тесты (54%) и написание кода (39%). Детализацию автор приводит по вторичному источнику в Medium. Эти проценты нельзя использовать как распределение рабочего времени.
+
+## Решение о запуске
+
+Автор рекомендует независимую техническую проверку коммерческого продукта до запуска. Особенно тщательно проверьте доступ к персональным данным, финансовые операции, корпоративные интеграции и управление серверами. Зафиксируйте, кто проверил реализацию, какие тесты прошли и кто отвечает за поддержку. Если корректность критической операции подтвердить некому, оставьте её на тестовых данных.
+
+---
+
+# Vibe coding: how to evaluate a prototype before launch
+
+**Original article author:** [Alexander Nikulin](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Source:** [Original Russian article](https://nikula.one/blog/vaibkoding-vozmoznosti-i-ograniceniia), 2026-12-19. Practical adaptation and English translation, version 2026-12-20.
+
+[Русский](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/ru/web/vibe-coding.md) · [Index](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Objective
+
+Decide whether an internal tool built by a domain specialist with AI is ready to go live. In February 2025, Andrej Karpathy coined the term *vibe coding* for a workflow in which people describe tasks in everyday language and rarely read the code. Collins named it word of the year that November. AI-assisted development can retain engineering oversight of architecture, testing, security and documentation.
+
+## Test the business logic with one report
+
+A marketer knows which data to compare and what decision the manager needs to make. Start with that decision. Suppose the manager needs to know when to investigate a drop in leads. Here is a sample acceptance test.
+
+1. Specify the sources, time zone, deduplication rule and alert threshold. Compare complete periods of equal length.
+2. Prepare a report by hand using test data. Before generating code, record the expected lead count and whether an alert should fire.
+3. Ask the AI to build a prototype. Compare its calculation with yours. Repeat with a duplicate lead, then with one source unavailable. The report should flag missing data so the manager can distinguish an outage from falling demand.
+4. Give the developer the test cases, expected results and discrepancies. Keep the tests for the next version.
+
+## Estimate the cost of going live
+
+Track time spent clarifying requirements, designing the architecture, writing and reviewing code, testing and integrating changes. Measure elapsed time from request to release separately. For a small tool that previously lacked funding, compare development and support costs with the cost of preparing reports by hand.
+
+The article cites three distinct findings.
+
+- In an [October 2026 survey by Karat and The Harris Poll](https://karat.com/resource/ai-workforce-transformation-report/), 82% of US technology leaders surveyed reported shipping more products and features. Meanwhile, 67% reported longer lead times for new features and 44% reported more code defects.
+- The authors of [Writing Code vs. Shipping Code](https://doi.org/10.3386/w35275) studied more than 500,000 GitHub developers. Across three generations of AI tools, commits rose by a cumulative 240% and releases by 30%.
+- In six teams covered by [Microsoft’s December 17, 2026 report](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf), the median wait for the first review comment rose from 1.21 to 8.65 hours. The share of changes merged within 30 days barely moved. The authors did not establish that AI caused the delay.
+
+The article’s chart gives the share of leaders reporting more time spent reviewing AI output (72%), refining requirements (60%), designing architecture (60%), testing (54%) and writing code (39%). The author attributes the breakdown to a secondary source on Medium. These percentages do not measure how teams divide their working hours.
+
+## Make the release decision
+
+The author recommends an independent technical review before deploying a commercial product. Pay particular attention to access to personal data, financial transactions, corporate integrations and server administration. Record who reviewed the implementation, which tests passed and who will support the service. Keep critical operations on test data until someone qualified can verify them.
