@@ -677,3 +677,119 @@ The article’s chart gives the share of leaders reporting more time spent revie
 ## Make the release decision
 
 The author recommends an independent technical review before deploying a commercial product. Pay particular attention to access to personal data, financial transactions, corporate integrations and server administration. Record who reviewed the implementation, which tests passed and who will support the service. Keep critical operations on test data until someone qualified can verify them.
+
+---
+
+# Как проверить, теряет ли бренд отеля ценность
+
+**Автор исходной статьи:** [Александр Никулин](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Источник:** [Оригинальная публикация](https://nikula.one/blog/devalvaciya-brenda-pochemu-pokupateli-perestayut-platit), 2026-12-26. Практическая адаптация, версия 2026-12-26.
+
+[English](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/en/marketing/brand-devaluation.md) · [Оглавление](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Задача
+
+Проверить, сохраняют ли покупатели готовность выбирать отель и платить за него больше. Александр Никулин называет девальвацией бренда постепенное снижение его ценности в глазах покупателей. Выручка сети в это время может расти за счёт новых объектов, а действующие отели уже продают прежний объём только со скидкой.
+
+## С чем сравнивать цену
+
+Возьмите отели, между которыми действительно выбирают ваши гости. Сопоставьте даты проживания, глубину бронирования, категорию номера, питание и условия отмены. Отдельно отметьте различия в расположении, инфраструктуре и сервисе. Если у конкурентов известны только открытые тарифы, сравнивайте их со своими открытыми тарифами. Фактические цены продаж анализируйте отдельно.
+
+В примере из статьи сутки стоят 30 000 ₽ в одном отеле и 20 000 ₽ в другом. Разница составляет 10 000 ₽, или 50% относительно второго отеля. Приписывать всю разницу бренду нельзя. Часть разницы могут объяснить свойства самих отелей.
+
+Для регулярного сравнения зафиксируйте набор конкурентов и способ расчёта. Например, считайте разницу в процентах по формуле `(тариф отеля / медианный тариф конкурентов − 1) × 100`. Смотрите, как меняется разрыв в сопоставимые сезоны.
+
+## Что проверить до изменения тарифа
+
+| Показатель | Как проверить |
+|---|---|
+| Ценовая премия | Проследите динамику разрыва с конкурентами по одинаковым типам номеров. Отметьте даты ремонта и изменения состава услуг. |
+| Продажи без скидок | Разделите число проданных без скидки номеро-ночей на все проданные номеро-ночи. Проверьте, какой скидки теперь требует прежняя загрузка. |
+| Повторные покупки | Из гостей одного периода выделите тех, кто вернулся за одинаковый срок наблюдения. Сравните доли по сезонам. |
+| Стоимость привлечения | Разделите расходы на привлечение на число новых гостей, которых вы отнесли к этим расходам. Сохраняйте одинаковые правила учёта. |
+| Состав аудитории | Сравните долю целевого сегмента среди гостей до и после кампании. Отдельно узнайте, как эти люди теперь оценивают отель. |
+| Реакция на рост цен | Сопоставьте темп бронирований до и после повышения с динамикой рынка на те же даты заезда. |
+| Причины отказов | Уточните, отменил ли человек поездку или выбрал другой отель, сколько заплатил и что повлияло на решение. |
+
+Если гость заплатил дороже на соседнем курорте, снижение покупательной способности вряд ли полностью объясняет потерю бронирования. Один отказ или ухудшение одного показателя ещё ничего не доказывают. Если разрыв в цене сокращается, доля возвратов падает и привлечение дорожает, изучите причины по сегментам.
+
+## Какие решения пересмотреть
+
+**Скидки.** Акция может помочь в низкий сезон. Если номер за 30 000 ₽ регулярно продают за 20 000 ₽, гость может привыкнуть ко второй цене и считать первую завышенной. Перед ответом на акцию конкурента оцените чувствительность своих гостей к цене. Сравните продажи по полному тарифу после обычной скидки и после предложения с ограниченным сроком.
+
+**Экономия на обслуживании.** Сопоставьте даты сокращения расходов на номерной фонд, смены поставщика в ресторане или пересмотра стандартов сервиса с повторяющимися жалобами. Выделите проблемы, за которые гости считают ответственным отель. Сравните экономию за период с возможной потерей дохода при снижении тарифа или числа повторных заездов.
+
+**Реклама.** Кампания с миллионами просмотров может снизить привлекательность отеля для постоянных гостей. В премиальном сегменте уточните, соответствует ли образ отеля представлениям этих людей об отдыхе и окружении. Сравните ответы с тем, кто в итоге забронировал номер.
+
+**Расширение сети.** Для более доступного объекта рассчитайте два варианта запуска, под общим и под отдельным брендом. Оцените, каких условий гость будет ждать в других отелях сети после первого визита. В расчёт включите возможное сокращение ценовой премии действующих отелей.
+
+## На что опирается автор
+
+- В 2025 году авторы работы в [Journal of Hospitality Marketing & Management](https://www.academia.edu/150270885/The_double_edged_sword_of_user_reviews_how_customer_feedback_can_build_and_break_hotel_brands) изучили 48 352 отзыва о 1 000 отелей. Из 12 факторов снижения потребительской ценности семь связаны с действиями компаний. Особенно негативно гости оценивали систематические проблемы, которые считали ответственностью отеля.
+- Модели из [International Journal of Hospitality Management](https://doi.org/10.1016/j.ijhm.2024.103780) (2024) учитывают предпочтения покупателей, отношение к бренду и чувствительность к цене. Повторять скидку конкурента экономически оправданно не во всех случаях.
+- В четырёх экспериментах из [International Journal of Hospitality Management](https://doi.org/10.1016/j.ijhm.2026.104615) (2026) ограниченные по времени предложения лучше обычных скидок сохраняли символическую ценность и привлекательность премиальных гостиничных брендов. Эксперименты не дают прогноза выручки конкретного отеля.
+- В октябре 2026 года [American Journal of Economics and Business Management](https://doi.org/10.31150/ajebm.v9i10.5639) опубликовал исследование связи маркетинговых решений, восприятия бренда и ценовой премии в 72 отелях Узбекистана за 2022–2025 годы. Рост текущих финансовых показателей сам по себе не доказывает роста капитала бренда.
+- В [International Journal of Hospitality Management](https://doi.org/10.1016/j.ijhm.2023.103572) (2024) авторы связали качество среды обслуживания и опыт гостей с их вовлечённостью. У премиальных гостиничных брендов вовлечённость положительно связана с капиталом бренда.
+
+## Что вынести на обсуждение руководства
+
+Для каждого решения запишите ожидаемую экономию или дополнительный доход, возможные последствия для гостей, показатель для проверки и дату пересмотра. Например, при сокращении расходов на обслуживание номеров операционный директор отслеживает повторные жалобы, а коммерческий проверяет, возвращаются ли гости по прежнему тарифу. Формула, таблица и распределение ролей предложены для практической проверки.
+
+---
+
+# How to assess whether a hotel brand is losing value
+
+**Original article author:** [Alexander Nikulin](https://nikula.one/blog/author/aleksandr-nikulin) · [NIKULA](https://nikula.one)
+
+**Source:** [Original Russian article](https://nikula.one/blog/devalvaciya-brenda-pochemu-pokupateli-perestayut-platit), 2026-12-26. Practical adaptation and English translation, version 2026-12-26.
+
+[Русский](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/ru/marketing/brand-devaluation.md) · [Index](https://github.com/alexsnikulin-ctrl/nikula-business-toolkit/blob/main/README.md)
+
+## Objective
+
+Check whether guests still choose your hotel and are willing to pay more for it. Alexander Nikulin uses brand devaluation to describe a gradual decline in the value customers see in a brand. New openings can lift group revenue even as existing hotels need discounts to sell the same number of room nights.
+
+## Establish a price benchmark
+
+Select hotels your guests actually consider. Match stay dates, booking lead time, room category, meal plan and cancellation terms. Record differences in location, amenities and service. If only published competitor rates are available, compare them with your own published rates. Analyse realised rates separately.
+
+In the article’s example, one hotel charges RUB 30,000 a night and another charges RUB 20,000. The gap is RUB 10,000, or 50% of the second hotel’s rate. Some of it may reflect differences between the properties. Attributing the entire gap to the brand would overstate what the comparison can tell you.
+
+Keep the competitor set and calculation consistent. One way to track the percentage gap is `(hotel rate / median competitor rate − 1) × 100`. Compare equivalent seasons.
+
+## Checks before changing rates
+
+| Measure | How to check it |
+|---|---|
+| Price premium | Track the gap for comparable room types. Record renovations and changes in included services. |
+| Full-rate sales | Divide undiscounted room nights sold by all room nights sold. Check the discount now needed to maintain occupancy. |
+| Repeat business | For each group of guests from a given period, measure the share who return within the same observation window. Compare seasons. |
+| Acquisition cost | Divide acquisition spending by the number of new guests attributed to it. Keep attribution rules consistent. |
+| Guest mix | Compare the target segment’s share of actual guests before and after a campaign. Ask that segment how they now view the hotel. |
+| Response to rate increases | Compare booking pace before and after the increase with market trends for the same arrival dates. |
+| Reasons for lost bookings | Ask whether the guest cancelled the trip or chose another property, what they paid and what drove the decision. |
+
+If a guest paid more at a nearby resort, falling purchasing power is unlikely to explain the entire loss. A single lost booking or a decline in one measure is inconclusive. If the rate gap narrows, fewer guests return and acquisition costs rise, investigate the reasons by segment.
+
+## Decisions worth revisiting
+
+**Discounts.** Promotions can fill rooms in low season. If a RUB 30,000 room regularly sells for RUB 20,000, guests may come to see the lower rate as normal and the higher one as excessive. Assess price sensitivity before matching a competing offer. Compare full-rate sales after a standard discount with those after a time-limited offer.
+
+**Service costs.** Match recurring complaints to changes in room maintenance spending, restaurant suppliers or resort service standards. Flag issues that guests hold the hotel responsible for. Compare savings over the period with potential revenue lost through lower rates or fewer repeat stays.
+
+**Advertising.** A campaign with millions of views can make a hotel less appealing to loyal guests. In the premium segment, ask whether the image conveyed fits the holiday and social setting guests expect. Compare their responses with the profile of people who booked.
+
+**Expansion.** Model a lower-priced opening under the existing name and under a separate brand. Consider what a first stay at the new property would lead guests to expect elsewhere in the group. Include the potential loss of rate premium at existing hotels in the financial comparison.
+
+## Evidence cited in the article
+
+- A 2025 study in the [Journal of Hospitality Marketing & Management](https://www.academia.edu/150270885/The_double_edged_sword_of_user_reviews_how_customer_feedback_can_build_and_break_hotel_brands) examined 48,352 reviews of 1,000 hotels. Seven of the 12 factors that eroded customer value related to company actions. Guests reacted particularly negatively to recurring problems they held the hotel responsible for.
+- Models in the [International Journal of Hospitality Management](https://doi.org/10.1016/j.ijhm.2024.103780) (2024) account for customer preferences, attitudes towards the brand and price sensitivity. Matching a competitor’s promotion does not always make economic sense.
+- In four experiments reported in the [International Journal of Hospitality Management](https://doi.org/10.1016/j.ijhm.2026.104615) (2026), time-limited offers preserved the symbolic value and appeal of premium hotel brands better than conventional discounts. These experiments do not predict revenue for an individual hotel.
+- In October 2026, the [American Journal of Economics and Business Management](https://doi.org/10.31150/ajebm.v9i10.5639) published a study of marketing decisions, brand perceptions and price premiums at 72 hotels in Uzbekistan over 2022–2025. Better current financial results alone do not establish that brand equity has grown.
+- A study in the [International Journal of Hospitality Management](https://doi.org/10.1016/j.ijhm.2023.103572) (2024) linked the quality of the service environment and guest experience to guest engagement. Engagement was positively associated with brand equity for premium hotel brands.
+
+## Management review
+
+Record the expected savings or additional revenue, possible consequences for guests, a measure to track and a review date for each decision. For example, after a cut in room maintenance spending, the operations director can track recurring complaints while the commercial director checks whether guests return at the previous rate. The formula, worksheet and allocation of responsibilities are practical suggestions.

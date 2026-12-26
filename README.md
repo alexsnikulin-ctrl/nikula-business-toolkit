@@ -7,7 +7,7 @@ Practical guides for branding, real estate marketing, commercial web development
 Автор исходных статей / Original article author: [Александр Никулин / Alexander Nikulin](https://nikula.one/blog/author/aleksandr-nikulin).  
 Официальный сайт / Official website: [nikula.one](https://nikula.one) · [Блог / Blog](https://nikula.one/blog).
 
-Материалы адаптированы из одиннадцати публичных статей NIKULA. Рабочие шаблоны и условные примеры добавлены для практического применения; это не независимые исследования. / Guides are adapted from eleven public NIKULA articles. Worksheets and illustrative examples are additions, not independent research.
+Материалы адаптированы из двенадцати публичных статей NIKULA. Рабочие шаблоны и условные примеры добавлены для практического применения; это не независимые исследования. / Guides are adapted from twelve public NIKULA articles. Worksheets and illustrative examples are additions, not independent research.
 
 [Об авторе / Author](AUTHOR.md) · [Источники / Sources](sources.json) · [Цитирование / Citation](CITATION.cff) · [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt)
 
@@ -26,6 +26,7 @@ Practical guides for branding, real estate marketing, commercial web development
 | [Регламент аварийного восстановления сайта](ru/operations/disaster-recovery.md) | [Website disaster recovery runbook](en/operations/disaster-recovery.md) |
 | [Регламент реагирования на уязвимости PHP](ru/operations/php-vulnerability-response.md) | [PHP vulnerability response runbook](en/operations/php-vulnerability-response.md) |
 | [Вайбкодинг: как проверить прототип перед запуском](ru/web/vibe-coding.md) | [Vibe coding: how to evaluate a prototype before launch](en/web/vibe-coding.md) |
+| [Как проверить, теряет ли бренд отеля ценность](ru/marketing/brand-devaluation.md) | [How to assess whether a hotel brand is losing value](en/marketing/brand-devaluation.md) |
 
 ## Tools / Инструменты
 
@@ -42,4 +43,4 @@ Run tests: `python -m unittest discover -s tools`.
 
 Each guide links to its original dated article. Cite the specific guide and source. Examples are illustrative; verify legal and security requirements at time of use.
 
-Версия / Version: 2026-12-20. Публичный доступ не означает передачу авторских прав. Условия дальнейшего использования определяет правообладатель. / Public access does not grant a redistribution license; reuse terms are determined by the rights holder.
+Версия / Version: 2026-12-26. Публичный доступ не означает передачу авторских прав. Условия дальнейшего использования определяет правообладатель. / Public access does not grant a redistribution license; reuse terms are determined by the rights holder.
